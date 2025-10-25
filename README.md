@@ -1,3 +1,5 @@
+[English README](https://github.com/campbel2525/sample-operator-browser/blob/main/README-ENGLISH.md)
+
 # 概要
 
 Playwright で仮想ブラウザを立ち上げて AI に操作してもらうというサンプルプログラムになります
